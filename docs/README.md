@@ -193,9 +193,15 @@ An unsolicited advice about the readings: it is definitely okay if you meet deta
 
 * [Slides of lecture 10]({{site.assetbaseurl}}{% link assets/2026/10/AMIDD-2026-10-LI-LO.pdf %})
 * Offline activities
-    * Please fill out a survey [Form URL to be updated] to give feedback about the lecture.
-    * Read [*Drug discovery effectiveness from the standpoint of therapeutic mechanisms and indications*]({{site.assetbaseurl}}{% link assets/2026/10/Shih-2018-DD-effectiveness-MoA.pdf %}) by Shih *et al.*, Nature Reviews Drug Discovery (2018). Submit your learnings [Form URL to be updated] until *December the 3rd*.
-    * Optional: In the lecture, we dissected the example of the discovery of a novel, reversible, and specific MAGL inhibitor. If you are interested in exploring the topic further, read the original publication [*Structure-Guided Discovery of cis-Hexahydro-pyrido-oxazinones as Reversible, Drug-like Monoacylglycerol Lipase Inhibitors*]({{site.assetbaseurl}}{% link assets/2026/09/Kuhn-JMedChem-2024.pdf %}) by Bernd Kuhn, *et al*. (J Med Chem, 2024).
+    * Please fill out [the survey to give feedback about the lecture](https://forms.gle/1Tn8YAdTKPjbf5wi7).
+    * Offline activity: Use literature search, search engines, and/or AI tools (with manual verification) to look for ML/AI models that predict following parameters for small-molecule drugs: (you don't have to check all of them: each participant is assigned to one parameter, and can choose another parameter of choice): (1) logD, (2) PAMPA permeability, (3) CYP induction, (4) potency against the primary target (you can either choose one target of interest, or look for models predicting multiple targets), (5) off-target binding or potency, (6) hERG activity, (7) phototoxicity, (8) plasma protein binding, (9) plasma clearance (CLp), and (10) volume of distribution at steady-state (Vss). Answer the following questions and submit your answers [to this Google Form](https://forms.gle/9V6nSTAR8Y6BhVgX9) by Thursday, December 10th, EOB:
+	    * Use you own words explaining what does the parameters mean, and why does it matter for drug discovery?
+	    * What model(s) did you find? Share the doi/publication/github repo, and explain briefly how it works.
+	    * How is the performance?
+	    * What do you conclude from these observations?
+    * Optional readings:
+    	* Read [*Drug discovery effectiveness from the standpoint of therapeutic mechanisms and indications*]({{site.assetbaseurl}}{% link assets/2026/10/Shih-2018-DD-effectiveness-MoA.pdf %}) by Shih *et al.*, Nature Reviews Drug Discovery (2018). Submit your learnings [Form URL to be updated] until *December the 3rd*.
+    	* In the lecture, we dissected the example of the discovery of a novel, reversible, and specific MAGL inhibitor. If you are interested in exploring the topic further, read the original publication [*Structure-Guided Discovery of cis-Hexahydro-pyrido-oxazinones as Reversible, Drug-like Monoacylglycerol Lipase Inhibitors*]({{site.assetbaseurl}}{% link assets/2026/09/Kuhn-JMedChem-2024.pdf %}) by Bernd Kuhn, *et al*. (J Med Chem, 2024).
 
 
 <p id="lec11"></p>
