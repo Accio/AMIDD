@@ -26,7 +26,7 @@ A one-page summary of the course 2026 can be found here [AMIDD 2026 Agenda]({{si
   * [Lecture 8: Causal inference](#lec8) (13.11.2026)
   * [Lecture 9: AI in drug discovery](#lec9) (20.11.2026, *Hörsaal -101, 1.0 UG, in der Alten Universität*)
   * [No lecture on 27.11.26 due to *Dies academicus*](#dies-academicus) (27.11.2026, no lecture)
-  * [Lecture 10: Mechanism and mode of action of drugs ](#lec10) (04.12.2026)
+  * [Lecture 10: Lead identification and lead optimization](#lec10) (04.12.2026)
   * [Lecture 11: PK/PD modeling and basics of clinical trials](#lec11) (11.12.2026)
   * [Lecture 12: A collaboration challenge](#lec12) (18.12.2026)
 - [Commonly Asked Questions and Answers](#QandA)
@@ -189,9 +189,9 @@ An unsolicited advice about the readings: it is definitely okay if you meet deta
 **AND**: NO LECTURE on *Dies academicus* on November 27th, 2026.
 
 <p id="lec10"></p>
-### Lecture 10: Mechanism and mode of action of drugs
+### Lecture 10: Lead identification and lead optimization
 
-* [Slides of lecture 10]({{site.assetbaseurl}}{% link assets/2026/10/AMIDD-2026-10-Network-and-omics.pdf %})
+* [Slides of lecture 10]({{site.assetbaseurl}}{% link assets/2026/10/AMIDD-2026-10-LI-LO.pdf %})
 * Offline activities
     * Please fill out a survey [Form URL to be updated] to give feedback about the lecture.
     * Read [*Drug discovery effectiveness from the standpoint of therapeutic mechanisms and indications*]({{site.assetbaseurl}}{% link assets/2026/10/Shih-2018-DD-effectiveness-MoA.pdf %}) by Shih *et al.*, Nature Reviews Drug Discovery (2018). Submit your learnings [Form URL to be updated] until *December the 3rd*.
