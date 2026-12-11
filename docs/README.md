@@ -27,7 +27,7 @@ A one-page summary of the course 2026 can be found here [AMIDD 2026 Agenda]({{si
   * [Lecture 9: AI in drug discovery](#lec9) (20.11.2026, *Hörsaal -101, 1.0 UG, in der Alten Universität*)
   * [No lecture on 27.11.26 due to *Dies academicus*](#dies-academicus) (27.11.2026, no lecture)
   * [Lecture 10: Lead identification and lead optimization](#lec10) (04.12.2026)
-  * [Lecture 11: PK/PD modeling and basics of clinical trials](#lec11) (11.12.2026)
+  * [Lecture 11: ADME, and PK/PD modeling](#lec11) (11.12.2026)
   * [Lecture 12: A collaboration challenge](#lec12) (18.12.2026)
 - [Commonly Asked Questions and Answers](#QandA)
 - [Further questions or suggestions?](#further-questions-or-suggestions)
@@ -205,11 +205,11 @@ An unsolicited advice about the readings: it is definitely okay if you meet deta
 
 
 <p id="lec11"></p>
-### Lecture 11: PK/PD modeling and basics of clinical trials
+### Lecture 11: ADME and PK/PD modeling
 
-In lecture 11, we will introduce PK/PD modelling and basic concepts in clinical trials.
+In lecture 11, we will introduce basic concepts of absorption, distribution, metabolism and distribution (ADME), pharmacokinetic and pharmacodynamic (PK/PD) modelling, and clinical trials.
 
-* [Slides of lecture 11]({{site.assetbaseurl}}{% link assets/2026/11/AMIDD-2026-11-PKPD.pdf %})
+* [Slides of lecture 11]({{site.assetbaseurl}}{% link assets/2026/11/AMIDD-2026-11-ADME-PK-PD.pdf %})
 * Offline activities: pick *one* publication to read, depending on your interest.
      * [Introduction to PBPK modelling] Jones, H. M., and K. Rowland‐Yeo. [Basic Concepts in Physiologically Based Pharmacokinetic Modeling in Drug Discovery and Development](https://doi.org/10.1038/psp.2013.41). CPT: Pharmacometrics & Systems Pharmacology (2013)
      * [Application of machine learning for PK prediction] Komissarov *et al.* [Actionable Predictions of Human Pharmacokinetics at the Drug Design Stage](https://pubs.acs.org/doi/abs/10.1021/acs.molpharmaceut.4c00311). Molecular Pharmaceutics (2024).
