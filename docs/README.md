@@ -216,7 +216,7 @@ Because we used the first 25 minutes for course's survey and feedback, we ended 
 * Offline activities: pick *one* publication to read, depending on your interest.
      * [Introduction to PBPK modelling] Jones, H. M., and K. Rowland‐Yeo. [Basic Concepts in Physiologically Based Pharmacokinetic Modeling in Drug Discovery and Development](https://doi.org/10.1038/psp.2013.41). CPT: Pharmacometrics & Systems Pharmacology (2013).
      * [Application of machine learning for PK prediction] Komissarov *et al.* [Actionable Predictions of Human Pharmacokinetics at the Drug Design Stage](https://pubs.acs.org/doi/abs/10.1021/acs.molpharmaceut.4c00311). Molecular Pharmaceutics (2024). The PDF version is [available here]({{site.assetbaseurl}}{% link assets/2026/11/Komissarov-2024.pdf %}).
-     * Confirm the completion of the task, and bring up any questions, [submit the form](https://forms.gle/McdtsgjsUzGQw8sM6) until EOB December 10th.
+     * Confirm the completion of the task, and bring up any questions, please [submit the form](https://forms.gle/McdtsgjsUzGQw8sM6) until EOB December 10th.
 
 <p id="lec12"></p>
 ### Lecture 12: A collaboration challenge
