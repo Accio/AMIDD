@@ -27,7 +27,7 @@ A one-page summary of the course 2026 can be found here [AMIDD 2026 Agenda]({{si
   * [Lecture 9: AI in drug discovery](#lec9) (20.11.2026, *Hörsaal -101, 1.0 UG, in der Alten Universität*)
   * [No lecture on 27.11.26 due to *Dies academicus*](#dies-academicus) (27.11.2026, no lecture)
   * [Lecture 10: Lead identification and lead optimization](#lec10) (04.12.2026)
-  * [Lecture 11: ADME, and PK/PD modeling](#lec11) (11.12.2026)
+  * [Lecture 11: ADME and PK/PD modeling](#lec11) (11.12.2026)
   * [Lecture 12: A collaboration challenge](#lec12) (18.12.2026)
 - [Commonly Asked Questions and Answers](#QandA)
 - [Further questions or suggestions?](#further-questions-or-suggestions)
