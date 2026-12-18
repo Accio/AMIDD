@@ -221,8 +221,6 @@ Because we used the first 25 minutes for course's survey and feedback, we ended 
 <p id="lec12"></p>
 ### Lecture 12: A collaboration challenge
 
-Details will be announced in the lecture.
-
 * [Feedback to and questions from lecture 11]({{site.assetbaseurl}}{% link assets/2026/12/AMIDD-2026-12-collaboration-challenge.pdf %})
 * [Group members]({{site.assetbaseurl}}{% link assets/2026/12/AMIDD-2026-collaboraton-challenge-group.pdf %})
 * [The last anonymous survey of the lecture](https://forms.gle/7msyiyLXBkzhYCFu9): I appreciate your input and ideas!
